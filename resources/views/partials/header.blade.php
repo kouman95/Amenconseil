@@ -1,0 +1,5 @@
+<header class="site-header"><div class="wrap header-inner">
+<a class="brand" href="{{ route('home') }}" aria-label="Amen Conseils — accueil"><img src="{{ asset('image/amen/logo-amen-conseils.png') }}" alt="Amen Conseils inc."></a>
+<input class="menu-check" type="checkbox" id="menu-toggle"><label class="menu-button" for="menu-toggle" aria-label="Ouvrir ou fermer le menu">☰</label>
+<nav class="nav" aria-label="Navigation principale"><a href="{{ route('home') }}" @if(request()->routeIs('home')) aria-current="page" @endif>Accueil</a><a href="{{ route('service') }}" @if(request()->routeIs('service')) aria-current="page" @endif>Services</a><a href="{{ route('governance') }}" @if(request()->routeIs('governance')) aria-current="page" @endif>Gouvernance</a><a href="{{ route('about') }}" @if(request()->routeIs('about')) aria-current="page" @endif>À propos</a><a href="{{ route('contact') }}" @if(request()->routeIs('contact')) aria-current="page" @endif>Contact</a></nav>
+<a class="button button-small" href="{{ route('contact') }}">Demander un diagnostic</a></div></header>
